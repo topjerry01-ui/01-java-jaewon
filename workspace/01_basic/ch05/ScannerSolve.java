@@ -1,5 +1,6 @@
 package ch05;
 
+import java.sql.SQLOutput;
 import java.util.Scanner;
 
 // 완성본은 ch05.ScannerSolve.java로 작성하세요.
@@ -15,18 +16,22 @@ public class ScannerSolve {
         // 하루님의 총점: 175, 평균: 87.5
 
         // 이곳에 코드를 작성하세요.
-        System.out.print("이름 입력: ");
+        System.out.print("이름: ");
         String name = scanner.nextLine();
 
-        System.out.print("총점 입력: ");
-        int score = scanner.nextInt();
+        System.out.print("국어 점수: ");
+        int korScore = scanner.nextInt();
 
-        System.out.print("평균 입력: ");
-        double average = scanner.nextDouble();
+        System.out.print("영어 점수: ");
+        int engScore = scanner.nextInt();
 
-        System.out.printf("%s님의 총점: %d 평균: %.1f", name, score, average);
+        int sum = korScore + engScore;
+        double avg = sum / 2.0;
+
+        System.out.printf("%s님의 총점: %d 평균: %.1f", name, sum, avg);
 
         scanner.close();
+
     }
 }
 
