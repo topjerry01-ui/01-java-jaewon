@@ -8,28 +8,38 @@ public class ForSolve {
         for(int i = 1; i <=100; i++){
             sum += i;
         }
-
         System.out.println("1부터 100까지의 합계: " + sum);
 
-
         // 1~100 홀수 합계
-        int sum1 = 0;
+        sum = 0;
         for(int i = 1; i <=100; i++){
             if(i % 2 != 0){
-                sum1 += i;
+                sum += i;
             }
         }
-        System.out.println("1부터 100까지의 홀수 합: " +sum1);
+        System.out.println("1부터 100까지의 홀수 합: " +sum);
+
+        sum = 0;
+        for(int i = 1; i <=100; i+=2){
+            sum += i;
+
+        }
+        System.out.println("1부터 100까지의 홀수 합: " +sum);
 
         // 1~100 짝수 합계
-        int sum2 = 0;
-        for(int i = 2; i <=100; i+=2){
-            sum2 += i;
+        sum = 0;
+        for(int i=1; i<=100; i++){
+            if(i % 2 == 0){
+                sum += i;
+            }
         }
+        System.out.println("1부터 100까지의 짝수 합: " + sum);
 
-        System.out.println("1부터 100까지의 짝수 합: " +sum2);
-
-
+        sum = 0;
+        for(int i=2; i<=100; i+=2){
+            sum += i;
+        }
+        System.out.println("1부터 100까지의 짝수 합: " + sum);
 
     }
 }

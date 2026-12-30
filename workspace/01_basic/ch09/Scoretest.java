@@ -18,7 +18,7 @@ public class Scoretest {
         // 각 학생의 총점과 평균 출력
         int haruSum = haruKor + haruEng + haruMath; // 총점
         double haruAvg = haruSum / 3.0; // 평균 91.66666
-//        haruAvg = Math.round(haruAvg / 3.0); // 평균(소수 첫째자리 반올림, 92)
+//        haruAvg = Math.round(haruAvg); // 평균(소수 첫째자리 반올림, 92)
         haruAvg = Math.round(haruAvg * 10) / 10.0; // 평균(소수 둘째자리 반올림, 91.7)
         System.out.println("하루의 총점: " + haruSum);
         System.out.println("하루의 평균: " + haruAvg);

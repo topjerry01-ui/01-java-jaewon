@@ -29,7 +29,7 @@ public class SwitchSolve {
         // SUN, SAT 경우 "주말" 출력
         // MON, TUE, WED, THU, FRI "평일" 출력
         // 그 밖의 경우 "알 수 없음" 출력
-        String day = "SUN"; // SUN, MON, TUE, WED, THU, FRI, SAT
+        String day = "TUE"; // SUN, MON, TUE, WED, THU, FRI, SAT
 
         // switch로 구현
         switch(day){

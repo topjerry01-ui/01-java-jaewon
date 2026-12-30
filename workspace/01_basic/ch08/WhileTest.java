@@ -4,7 +4,7 @@ package ch08;
 public class WhileTest {
     public static void main(String[] args){
         int i = 1; // 시작 숫자
-        int num = 5; // 마지막 숫자
+        int num = 10000; // 마지막 숫자
         int sum = 0; // 합계
 
         // 반복문 없이 구현
